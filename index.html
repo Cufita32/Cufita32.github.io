@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Sorpresa jeje!</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <!-- Pantalla inicial -->
+    <div id="pantalla-inicio" class="tarjeta">
+      <span class="emoji-grande">🎄🥳</span>
+      <h1>¡Hola, Mami!</h1>
+      <p class="subtitulo">Tengo un saludo especial preparado para vos.</p>
+      <button id="btnContinuar" class="btn-continuar">Continuar</button>
+    </div>
+
+    <!-- Pantalla del saludo (oculta al principio) -->
+    <div id="pantalla-saludo" class="tarjeta oculto">
+      <span class="emoji-grande">✨🥂</span>
+      <h2>¡Felices Fiestas!</h2>
+      <p class="mensaje">
+        Espero que pases unas hermosas fiestas, rodeada de buena gente, descanso, alegría y todo lo mejor para lo que viene.
+      </p>
+      <button id="btnVolver" class="btn-secundario">Volver al inicio</button>
+      <button id="btnFelicidades" class="btn-secundario">Enviar felicidades</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
